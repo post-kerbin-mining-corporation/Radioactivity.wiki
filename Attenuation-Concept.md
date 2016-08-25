@@ -19,7 +19,7 @@ If = I0 * (d1^2)/(d2^2)
 
 Attenuation is done via the inverse square law for distance multiplied by material attenuation.
 
-If = I0 * (d1^2)/(d2^2) * e^(-rho*lambda*(d2-d1))
+If = I0 * (d1^2)/(d2^2) * e^(-rho * lambda * (d2-d1))
 
 * I0 = dose at beginning of zone
 * If = dose at end of zone
