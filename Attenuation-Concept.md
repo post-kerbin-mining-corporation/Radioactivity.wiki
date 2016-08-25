@@ -34,7 +34,7 @@ Rho is derived procedurally from part mass and part drag cubes. Lambda is set at
 
 In the current model, all terrain is opaque no matter the thickness or composition. The attenuated value through a Terrain zone is always 0.0;
 
-If = I0* 0.0
+If = I0 * 0.0
 
 * I0 = dose at beginning of zone
 * If = dose at end of zone
