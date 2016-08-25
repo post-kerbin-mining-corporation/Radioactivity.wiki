@@ -17,7 +17,7 @@ If = I0 * (d1^2)/(d2^2)
 
 ## Case 2: Part
 
-Attenuation is done via the inverse square law and material attenuation
+Attenuation is done via the inverse square law for distance multiplied by material attenuation.
 
 If = I0 * (d1^2)/(d2^2) * e^(-rho*lambda*(d2-d1))
 
@@ -25,8 +25,10 @@ If = I0 * (d1^2)/(d2^2) * e^(-rho*lambda*(d2-d1))
 * If = dose at end of zone
 * d1 = distance from source at beginning of zone
 * d2 = distance from source at end of zone
-rho = part density
-lambda = gamma ray mass attenuation constant
+* rho = part density
+* lambda = gamma ray mass attenuation constant
+
+Rho is derived procedurally from part mass and part drag cubes. Lambda is set at 1.5 by default (approximately aluminum), it can be changed for any part using a provided PartModule.
 
 ## Case 3: Terrain
 
