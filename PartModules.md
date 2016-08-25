@@ -12,6 +12,8 @@ This module marks a specific part as a consumer of radiation. It should be added
 
 ## Absorber Modules
 
+Absorber modules are the modules that actually apply radiation effects. They communicate with the RadioactiveSink, determine what radiation has been received, and do effects based on that. 
+
 ### RadiationTracker
 A module that tracks current radiation dose rate and total radiation dose. No effects.
 * **AbsorberID**: a string specifying the SinkID of the RadioactiveSink to use
@@ -39,7 +41,15 @@ A module that irradiates crew members in the current part based on the radiation
 
 ## RadioactiveSource
 
+This module marks a specific part as an emitter of radiation. It should be added to any part you want to receive radiation effects. Usually you will only want one of these per part, but in some very specific cases you might want more (highly different emission points for different sources).
+
+* **SourceID**: A string specifying an identifier for the emitter, e.g. "Nuclear Reactor"
+* **EmitterTransformName**: A string specifying the name of the model Transform to be used for the emission point. If not specified, will default to the part root. 
+* **IconID**: An integer specifying the icon to be used for this sink on the Overlay
+
 ## Emitter Modules
+
+Emitter modules actually provide the radiation that is emitted by the source. The RadioactiveSource will look through all of these modules and see what the total emission is, then emit that. 
 
 ### RadioactiveEngine
 A module that emits radiation based on the throttle of the engine.
@@ -58,7 +68,7 @@ A module that emits radiation based on the amount of a resource present on a par
 # Other
 
 ### RadiationShadowShield
-Defines a shadow shield inside a part to virtually attenuate rays from a certain direction
+Defines a shadow shield inside an emitter part to virtually attenuate rays leaving it in a certain direction. Multiple shadow shields can be specified. At the moment, all shields are assumed to be perpendicular to the emission position -> shield position vector. 
 
 * **ShieldName**: unused
 * **ShieldGeometry**: unused
