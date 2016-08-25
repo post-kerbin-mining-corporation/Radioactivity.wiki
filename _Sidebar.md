@@ -8,6 +8,6 @@
 
 ###Modders
 * [Interacting with Radioactivity](https://github.com/ChrisAdderley/Radioactivity/wiki/Interacting-With-Radioactivity)
-* [Tweaking Settings]
+* [Tweaking Settings](https://github.com/ChrisAdderley/Radioactivity/wiki/Tweaking-Settings)
 * [Part Modules](https://github.com/ChrisAdderley/Radioactivity/wiki/PartModules)
 * [Interfaces](https://github.com/ChrisAdderley/Radioactivity/wiki/Interfaces)
