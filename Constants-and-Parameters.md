@@ -1,3 +1,5 @@
+Settings for parts in the mod do need to be chosen somewhat carefully. Here are how some of the ones in the mod are done.
+
 # Attenuation Constants
 Attenuation constants are derived from material constants for 500 keV gamma rays. It's easier to find attenuation constants in linear terms (cm-1) so they should be converted via this formula. 
 
