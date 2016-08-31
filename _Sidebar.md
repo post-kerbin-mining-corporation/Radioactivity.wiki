@@ -1,8 +1,8 @@
 ###Basics 
 * [Overview](https://github.com/ChrisAdderley/Radioactivity/wiki/Overview)
-* [Part Properties](https://github.com/ChrisAdderley/Radioactivity/wiki/Part-Properties)
-* Kerbals
-* Useful Numbers
+* [Protecting from Radiation](https://github.com/ChrisAdderley/Radioactivity/wiki/Protecting-from-Radiation)
+* [Stock Part Properties](https://github.com/ChrisAdderley/Radioactivity/wiki/Part-Properties)
+* [Kerbals and Radiation](https://github.com/ChrisAdderley/Radioactivity/wiki/Kerbals-and-Radiation)
 
 ###In-Depth 
 * [Choosing Settings](https://github.com/ChrisAdderley/Radioactivity/wiki/Constants-and-Parameters)
