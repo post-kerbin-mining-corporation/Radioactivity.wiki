@@ -10,10 +10,10 @@ Attenuation is done via the inverse square law.
 
 If = I0 * (d1^2)/(d2^2)
 
-* I0 = dose at beginning of zone
-* If = dose at end of zone
-* d1 = distance from source at beginning of zone
-* d2 = distance from source at end of zone
+* I0 = dose rate at beginning of zone (Sv/s)
+* If = dose rate at end of zone (Sv/s) 
+* d1 = distance from source at beginning of zone (m)
+* d2 = distance from source at end of zone (m)
 
 ## Case 2: Part
 
@@ -21,14 +21,14 @@ Attenuation is done via the inverse square law for distance multiplied by materi
 
 If = I0 * (d1^2)/(d2^2) * e^(-rho * lambda * (d2-d1))
 
-* I0 = dose at beginning of zone
-* If = dose at end of zone
-* d1 = distance from source at beginning of zone
-* d2 = distance from source at end of zone
-* rho = part density
-* lambda = gamma ray mass attenuation constant
+* I0 = dose rate at beginning of zone (Sv/s)
+* If = dose rate at end of zone (Sv/s)
+* d1 = distance from source at beginning of zone (m)
+* d2 = distance from source at end of zone (m)
+* rho = part density (t/m3)
+* lambda = gamma ray mass attenuation constant (m2/t)
 
-Rho is derived procedurally from part mass and part drag cubes. Lambda is set at 1.5 by default (approximately aluminum), it can be changed for any part using a provided PartModule.
+Rho is derived procedurally from part mass and part drag cubes. Lambda is set at 8.5 by default (approximately aluminum), it can be changed for any part using a provided PartModule.
 
 ## Case 3: Terrain
 
@@ -36,6 +36,6 @@ In the current model, all terrain is opaque no matter the thickness or compositi
 
 If = I0 * 0.0
 
-* I0 = dose at beginning of zone
-* If = dose at end of zone
+* I0 = dose rate at beginning of zone (Sv/s)
+* If = dose rate at end of zone (Sv/s)
 
