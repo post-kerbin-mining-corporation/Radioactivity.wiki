@@ -10,7 +10,7 @@ Radioactivity is pretty customizable. It's possible to use ModuleManager to edit
 
 ## Part Defaults
 
-* **DefaultMassAttenuationCoefficient:** float, default value for the mass attenuation coefficient for parts, in cm2/g
+* **DefaultMassAttenuationCoefficient:** float, default value for the mass attenuation coefficient for parts, in m2/t
 * **DefaultDensity:** float, default fallback for part density when procedural calculations fail
 
 ## Overlay Settings
