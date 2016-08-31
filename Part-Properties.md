@@ -23,5 +23,8 @@ Drone cores absorb radiation from sources. Their control abilities (SAS level) a
 
 ## Science Instruments
 
-* *Low sensitivity parts**
-* *Low sensitivity parts**
+Science instruments absorb radiation from sources. The science returns from experiments are degraded proportional to the radiation flux they are exposed to. Different experiments have different sensitivities. 
+
+* **Low sensitivity parts:** materials study, goo study
+* **Medium sensitivity parts:** accelerometer, thermometer, barometer
+* **High sensitivity parts:** gravimeter
