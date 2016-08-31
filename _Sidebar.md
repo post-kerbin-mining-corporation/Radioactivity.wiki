@@ -1,5 +1,5 @@
 ###Basics 
-* [Overview](https://github.com/ChrisAdderley/Radioactivity/wiki/Overview)
+* [Overview](https://github.com/ChrisAdderley/Radioactivity/wiki)
 * [Protecting from Radiation](https://github.com/ChrisAdderley/Radioactivity/wiki/Protecting-from-Radiation)
 * [Kerbals and Radiation](https://github.com/ChrisAdderley/Radioactivity/wiki/Kerbals-and-Radiation)
 * [Stock Part Properties](https://github.com/ChrisAdderley/Radioactivity/wiki/Part-Properties)
