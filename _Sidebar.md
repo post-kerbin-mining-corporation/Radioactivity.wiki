@@ -4,6 +4,7 @@
 * Useful Numbers
 
 ###In-Depth 
+* [Choosing Settings](https://github.com/ChrisAdderley/Radioactivity/wiki/Constants-and-Parameters)
 * [Attenuation Model](https://github.com/ChrisAdderley/Radioactivity/wiki/Attenuation-Concept)
 
 ###Modders
