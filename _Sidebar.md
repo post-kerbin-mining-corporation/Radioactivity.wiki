@@ -1,5 +1,6 @@
 ###Basics 
 * [Overview](https://github.com/ChrisAdderley/Radioactivity/wiki/Overview)
+* [Part Properties](https://github.com/ChrisAdderley/Radioactivity/wiki/Part-Properties)
 * Kerbals
 * Useful Numbers
 
