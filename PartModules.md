@@ -75,7 +75,7 @@ Defines a shadow shield inside an emitter part to virtually attenuate rays leavi
 * **ShieldPosition**: a Vector3 string specifying relative position of the shield in part space
 * **ShieldDensity**: a float specifying density of the shield
 * **ShieldThickness**: a float specifying thickness of the shield
-* **MassAttenuationCoeffecient**: a float defining the mass attenuation constant for the shield
+* **MassAttenuationCoeffecient**: a float defining the mass attenuation constant for the shield (m2/t)
 
 ### RadiationParameters
 Provides the ability to override auto-calculated radiation-attenuating parameters for a part
