@@ -7,7 +7,8 @@
 
 ###In-Depth 
 * [Choosing Settings](https://github.com/ChrisAdderley/Radioactivity/wiki/Constants-and-Parameters)
-* [Attenuation Model](https://github.com/ChrisAdderley/Radioactivity/wiki/Attenuation-Concept)
+* [Point Attenuation Model](https://github.com/ChrisAdderley/Radioactivity/wiki/Attenuation-Concept)
+* Solar Radiation Model
 
 ###Modders
 * [Interacting with Radioactivity](https://github.com/ChrisAdderley/Radioactivity/wiki/Interacting-With-Radioactivity)
